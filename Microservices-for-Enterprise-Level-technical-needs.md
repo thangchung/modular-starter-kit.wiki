@@ -1,0 +1,34 @@
+- Development
+  - Design tools
+  - Test tools
+  - API Discovery
+  - Container Creation
+  - IDEs
+- Mediation
+  - Routing
+  - Service Discovery
+  - Rate Limiting
+  - Orchestration
+  - Transcoding
+- Security
+  - Access Control
+  - Identity Management
+  - PKI
+- Deployment
+  - Container Orchestration
+  - CD Pipelines
+  - Repositories
+  - Release Management
+- Hosting
+  - Container Hosting
+  - IaaS / PaaS / FaaS
+  - Data Management
+  - Storage
+- Monitoring
+  - Logging
+  - Correlation
+  - Analytics
+  - Anomaly Detection
+  - Event Execution
+
+Reference to [Microservice Architecture for the Enterprise ](http://transform.ca.com/rs/117-QWV-692/images/679325-microservice-architecture-for-the-enterprise.pdf?aliId=129948685)
